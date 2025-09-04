@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Diegocsharp\\PROFEPRACTICA04092025\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F23922D-D974-4D2B-9B50-070E6088771D}|PROFEPRACTICA04092025\\PROFEPRACTICA04092025.csproj|c:\\diegocsharp\\profepractica04092025\\profepractica04092025\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F23922D-D974-4D2B-9B50-070E6088771D}|PROFEPRACTICA04092025\\PROFEPRACTICA04092025.csproj|solutionrelative:profepractica04092025\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F23922D-D974-4D2B-9B50-070E6088771D}|PROFEPRACTICA04092025\\PROFEPRACTICA04092025.csproj|c:\\diegocsharp\\profepractica04092025\\profepractica04092025\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F23922D-D974-4D2B-9B50-070E6088771D}|PROFEPRACTICA04092025\\PROFEPRACTICA04092025.csproj|solutionrelative:profepractica04092025\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F23922D-D974-4D2B-9B50-070E6088771D}|PROFEPRACTICA04092025\\PROFEPRACTICA04092025.csproj|c:\\diegocsharp\\profepractica04092025\\profepractica04092025\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2F23922D-D974-4D2B-9B50-070E6088771D}|PROFEPRACTICA04092025\\PROFEPRACTICA04092025.csproj|solutionrelative:profepractica04092025\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F23922D-D974-4D2B-9B50-070E6088771D}|PROFEPRACTICA04092025\\PROFEPRACTICA04092025.csproj|c:\\diegocsharp\\profepractica04092025\\profepractica04092025\\clase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F23922D-D974-4D2B-9B50-070E6088771D}|PROFEPRACTICA04092025\\PROFEPRACTICA04092025.csproj|solutionrelative:profepractica04092025\\clase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Diegocsharp\\PROFEPRACTICA04092025\\PROFEPRACTICA04092025\\Form1.cs",
+              "RelativeDocumentMoniker": "PROFEPRACTICA04092025\\Form1.cs",
+              "ToolTip": "C:\\Diegocsharp\\PROFEPRACTICA04092025\\PROFEPRACTICA04092025\\Form1.cs",
+              "RelativeToolTip": "PROFEPRACTICA04092025\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T16:22:38.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Nodo.cs",
+              "DocumentMoniker": "C:\\Diegocsharp\\PROFEPRACTICA04092025\\PROFEPRACTICA04092025\\Nodo.cs",
+              "RelativeDocumentMoniker": "PROFEPRACTICA04092025\\Nodo.cs",
+              "ToolTip": "C:\\Diegocsharp\\PROFEPRACTICA04092025\\PROFEPRACTICA04092025\\Nodo.cs",
+              "RelativeToolTip": "PROFEPRACTICA04092025\\Nodo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T15:56:07.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Clase.cs",
+              "DocumentMoniker": "C:\\Diegocsharp\\PROFEPRACTICA04092025\\PROFEPRACTICA04092025\\Clase.cs",
+              "RelativeDocumentMoniker": "PROFEPRACTICA04092025\\Clase.cs",
+              "ToolTip": "C:\\Diegocsharp\\PROFEPRACTICA04092025\\PROFEPRACTICA04092025\\Clase.cs",
+              "RelativeToolTip": "PROFEPRACTICA04092025\\Clase.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T15:55:58.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Diegocsharp\\PROFEPRACTICA04092025\\PROFEPRACTICA04092025\\Form1.cs",
+              "RelativeDocumentMoniker": "PROFEPRACTICA04092025\\Form1.cs",
+              "ToolTip": "C:\\Diegocsharp\\PROFEPRACTICA04092025\\PROFEPRACTICA04092025\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "PROFEPRACTICA04092025\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T15:55:44.828Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
